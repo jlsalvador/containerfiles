@@ -1,4 +1,5 @@
 IMG ?= docker.io/jlsalvador/opencode
+TARGET ?= dev
 PLATFORMS ?= linux/arm64,linux/amd64
 NO_CACHE ?=
 ifeq ($(strip $(NO_CACHE)),1)
@@ -18,6 +19,7 @@ build:
 		$(NO_CACHE_FLAG) \
 		--manifest ${IMG} \
 		-f Dockerfile \
+		--target=${TARGET} \
 		.
 
 .PHONY: publish

@@ -2,13 +2,21 @@
 
 These are my public branches that I use for my own personal projects:
 
+## Branches
 
-## Branches:
-- [curl-jq](https://github.com/jlsalvador/containerfiles/tree/curl-jq): Alpine with Curl and Jq.
-- [postgres](https://github.com/jlsalvador/containerfiles/tree/postgres): The Docker official image with `huge_pages = off`.
-- [remotedesktop](https://github.com/jlsalvador/containerfiles/tree/remotedesktop): LXQT desktop with Firefox for amd64 & arm64 connectable through VNC.
-- [torproxy](https://github.com/jlsalvador/containerfiles/tree/torproxy): Alpine with Tor and SOCKSPort 0.0.0.0:9050.
-
+- [curl-jq](https://github.com/jlsalvador/containerfiles/tree/curl-jq):
+  Alpine with Curl and Jq.
+- [offlineimap](https://github.com/jlsalvador/containerfiles/tree/offlineimap):
+  Alpine with OfflineIMAP, Mutt and Vim for syncing your mail.
+- [opencode](https://github.com/jlsalvador/containerfiles/tree/opencode):
+  Debian slim with [OpenCode](https://opencode.ai) installed at runtime and
+  served on port 4096.
+- [postgres](https://github.com/jlsalvador/containerfiles/tree/postgres):
+  The Docker official image with `huge_pages = off`.
+- [remotedesktop](https://github.com/jlsalvador/containerfiles/tree/remotedesktop):
+  LXQT desktop with Firefox connectable through VNC.
+- [torproxy](https://github.com/jlsalvador/containerfiles/tree/torproxy):
+  Alpine with Tor and SOCKSPort 0.0.0.0:9050.
 
 ## License
 

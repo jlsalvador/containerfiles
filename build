@@ -4,7 +4,7 @@ set -ex
 BUILDER="docker_builder"
 IMAGE="jlsalvador/postgres"
 
-build () {
+build() {
 	VERSION=$1
 	LATEST=${2:-0}
 	TAGS=("${IMAGE}:${VERSION}-alpine")
@@ -32,7 +32,7 @@ cleanup() {
 trap cleanup ERR EXIT
 
 docker buildx create --use --name "${BUILDER}"
-VERSIONS=(12 13 14 15 16 17 18)
+VERSIONS=(12 13 14 15 16 17 18 19)
 for VERSION in "${VERSIONS[@]}"; do
 	if [ "${VERSION}" -eq "${VERSIONS[-1]}" ]; then
 		LATEST=1
